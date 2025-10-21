@@ -1,0 +1,26 @@
+body{
+  margin: 20px;
+  font-family: Trebuchet MS, Geneva, Tahoma, Sans-Serif;
+}
+
+.card{
+  width: 450px;
+  padding: 20px;
+  display: flex;
+  justify-content: space-around;
+  margin: 0 auto;
+  text-align: center;
+  color: #2b2839;
+  background: #f5f3f4;
+  border-bottom: 7px solid #a4161a;
+  border-right: 7px solid #a4161a;
+  border-radius: 20px;
+}
+
+.profilepicture{
+  width: 150px;
+}
+
+.dottedblueborder{
+  border: 1px dotted blue;
+}
